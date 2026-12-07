@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function HeaderSection() {
+export default function HeaderSection({ jobTitle }) {
 	return (
 		<div className="space-y-2">
 			{/* Name unchanged */}
@@ -10,7 +10,7 @@ export default function HeaderSection() {
 
 			{/* Increased about +30% */}
 			<p className="text-[1.35rem] text-gray-200 leading-snug">
-				Care Project Manager @ Nokia
+				{jobTitle}
 			</p>
 
 			<p className="text-sky-300 text-[1.35rem] font-medium">
