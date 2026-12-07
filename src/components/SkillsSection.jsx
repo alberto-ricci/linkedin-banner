@@ -7,33 +7,29 @@ import {
 	IconHeartHandshake,
 } from "@tabler/icons-react";
 
-const ICON_PROPS = { size: 64, stroke: 1.5 };
+const ICON_PROPS = { size: 46, stroke: 1.5 };
+
+const ROLES = [
+	{ Icon: IconHierarchy2, label: "Agile PM" },
+	{ Icon: IconCode, label: "Full stack" },
+	{ Icon: IconRobot, label: "AI" },
+	{ Icon: IconDeviceGamepad2, label: "Game dev", note: "mblede.itch.io" },
+	{ Icon: IconHeartHandshake, label: "Volunteering" },
+];
 
 export default function SkillsSection() {
-	const roles = [
-		{ icon: <IconHierarchy2 {...ICON_PROPS} />, label: "Agile Project Management" },
-		{ icon: <IconCode {...ICON_PROPS} />, label: "Full Stack Programming" },
-		{ icon: <IconRobot {...ICON_PROPS} />, label: "AI & Automation" },
-		{
-			icon: <IconDeviceGamepad2 {...ICON_PROPS} />,
-			label: "Game Dev",
-			note: "mblede.itch.io",
-		},
-		{ icon: <IconHeartHandshake {...ICON_PROPS} />, label: "Volunteering" },
-	];
-
 	return (
-		<div className="flex gap-16 justify-end items-start mt-6">
-			{roles.map((role) => (
-				<div key={role.label} className="flex flex-col items-center">
-					<div className="mb-2 text-[#993C1D]">{role.icon}</div>
-					<p className="text-xl text-[#444441] whitespace-nowrap">
-						{role.label}
-					</p>
-					{role.note && (
-						<p className="text-base text-[#993C1D] whitespace-nowrap">
-							{role.note}
-						</p>
+		<div className="absolute right-[63px] bottom-[95px] flex gap-[37px] items-start">
+			{ROLES.map(({ Icon, label, note }) => (
+				<div key={label} className="flex flex-col items-center gap-[4px] text-accent">
+					{React.createElement(Icon, ICON_PROPS)}
+					<span className="text-[26px] leading-tight text-ink-2 whitespace-nowrap">
+						{label}
+					</span>
+					{note && (
+						<span className="text-[24px] leading-tight whitespace-nowrap">
+							{note}
+						</span>
 					)}
 				</div>
 			))}

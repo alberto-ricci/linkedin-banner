@@ -5,15 +5,20 @@ export default function FooterSection() {
 	const languages = ["IT", "GB", "RO"];
 
 	return (
-		<div className="flex items-center justify-end gap-3 text-lg text-[#5F5E5A] italic mt-4">
+		<div className="absolute right-[63px] bottom-[28px] flex items-center gap-[16px] text-[24px] italic text-ink-3">
 			<span>Always happy to connect, I speak</span>
-			<div className="flex gap-2">
+			<div className="flex gap-[10px]">
 				{languages.map((code) => (
 					<ReactCountryFlag
 						key={code}
 						countryCode={code}
 						svg
-						style={{ width: "1.5em", height: "1.5em" }}
+						style={{
+							width: "37px",
+							height: "26px",
+							objectFit: "cover",
+							border: "1px solid #B4B2A9",
+						}}
 					/>
 				))}
 			</div>

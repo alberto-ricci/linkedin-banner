@@ -2,16 +2,12 @@ import React from "react";
 
 export default function HeaderSection({ jobTitle, tagline }) {
 	return (
-		<div className="space-y-2">
-			<h1 className="font-serif text-5xl font-medium tracking-tight text-[#2C2C2A]">
+		<div className="absolute right-[63px] top-[32px] text-right">
+			<h1 className="font-serif text-[52px] font-medium leading-[1.1] text-ink">
 				Alberto Ricci
 			</h1>
-
-			<p className="text-[1.35rem] text-[#5F5E5A] leading-snug">
-				{jobTitle}
-			</p>
-
-			<p className="text-[1.35rem] text-[#993C1D]">{tagline}</p>
+			<p className="text-[28px] leading-[1.4] text-ink-3">{jobTitle}</p>
+			<p className="text-[28px] leading-[1.4] text-accent">{tagline}</p>
 		</div>
 	);
 }

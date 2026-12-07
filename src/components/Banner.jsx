@@ -28,7 +28,7 @@ function TextField({ label, value, onChange }) {
 				value={value}
 				onChange={(e) => onChange(e.target.value)}
 				className="w-[28rem] px-3 py-2 rounded-md border border-gray-300 bg-white
-          focus:outline-none focus:ring-2 focus:ring-[#D85A30]"
+          focus:outline-none focus:ring-2 focus:ring-accent"
 			/>
 		</label>
 	);
@@ -77,7 +77,7 @@ export default function Banner() {
 
 			<button
 				onClick={handleDownload}
-				className="px-5 py-2 rounded-md bg-[#D85A30] hover:bg-[#993C1D]
+				className="px-5 py-2 rounded-md bg-accent hover:bg-accent-dark
           text-white font-medium shadow-md transition"
 			>
 				Download as JPG

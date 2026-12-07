@@ -1,1 +1,14 @@
 @import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/source-serif-4";
+
+@theme {
+	--font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+	--font-serif: "Source Serif 4 Variable", ui-serif, Georgia, serif;
+	--color-accent: #8a1e03;
+	--color-accent-dark: #6b1702;
+	--color-paper: #f1efe8;
+	--color-ink: #2c2c2a;
+	--color-ink-2: #444441;
+	--color-ink-3: #5f5e5a;
+}
