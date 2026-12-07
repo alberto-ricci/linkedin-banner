@@ -38,11 +38,11 @@ export default function Banner() {
 	const bannerRef = useRef(null);
 	const [jobTitle, setJobTitle] = useStoredText(
 		"banner.jobTitle",
-		"Care Project Manager @ Nokia",
+		"Care Project Manager, Nokia",
 	);
 	const [tagline, setTagline] = useStoredText(
 		"banner.tagline",
-		"Learning Game Development & Tech Enthusiast",
+		"Automation architect, now making games",
 	);
 
 	const handleDownload = async () => {

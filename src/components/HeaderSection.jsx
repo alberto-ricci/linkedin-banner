@@ -8,7 +8,7 @@ export default function HeaderSection({ jobTitle, tagline }) {
 				Alberto Ricci
 			</h1>
 			<p className="text-[28px] leading-[1.4] text-ink-3">{jobTitle}</p>
-			<p className="text-[28px] leading-[1.4] font-medium tracking-[-0.005em] text-accent">{tagline}</p>
+			<p className="text-[26px] leading-[1.4] font-medium tracking-[-0.005em] text-accent">{tagline}</p>
 		</div>
 	);
 }

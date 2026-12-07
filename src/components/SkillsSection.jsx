@@ -7,6 +7,9 @@ import {
 	IconHeartHandshake,
 	IconBrandItch,
 	IconCertificate,
+	IconBrandReact,
+	IconBolt,
+	IconWorld,
 } from "@tabler/icons-react";
 
 const ICON_PROPS = { size: 44, stroke: 1.5 };
@@ -17,19 +20,31 @@ const ROLES = [
 		label: "Agile PM",
 		note: { Icon: IconCertificate, text: "PSM I" },
 	},
-	{ Icon: IconCode, label: "Full stack" },
-	{ Icon: IconRobot, label: "AI" },
+	{
+		Icon: IconCode,
+		label: "Full stack",
+		note: { Icon: IconBrandReact, text: "React · SQL" },
+	},
+	{
+		Icon: IconRobot,
+		label: "AI & automation",
+		note: { Icon: IconBolt, text: "Power Automate" },
+	},
 	{
 		Icon: IconDeviceGamepad2,
 		label: "Game dev",
 		note: { Icon: IconBrandItch, text: "mblede.itch.io" },
 	},
-	{ Icon: IconHeartHandshake, label: "Volunteering" },
+	{
+		Icon: IconHeartHandshake,
+		label: "Volunteering",
+		note: { Icon: IconWorld, text: "Erasmus+" },
+	},
 ];
 
 export default function SkillsSection() {
 	return (
-		<div className="absolute right-[63px] top-[209px] flex gap-[44px] items-start">
+		<div className="absolute right-[63px] top-[206px] flex gap-[44px] items-start">
 			{ROLES.map(({ Icon, label, note }) => (
 				<div key={label} className="relative flex flex-col items-center gap-[6px] text-accent">
 					{React.createElement(Icon, ICON_PROPS)}
@@ -37,8 +52,8 @@ export default function SkillsSection() {
 						{label}
 					</span>
 					{note && (
-						<span className="absolute top-full mt-[8px] flex items-center gap-[5px] rounded-full border border-accent/25 px-[10px] py-[2px] text-[15px] font-medium leading-snug whitespace-nowrap">
-							{React.createElement(note.Icon, { size: 15, stroke: 1.75 })}
+						<span className="absolute top-full mt-[8px] flex items-center gap-[5px] rounded-full border border-accent/25 px-[10px] py-[2px] text-[17px] font-medium leading-snug whitespace-nowrap">
+							{React.createElement(note.Icon, { size: 17, stroke: 1.75 })}
 							{note.text}
 						</span>
 					)}
