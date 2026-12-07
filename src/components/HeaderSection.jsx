@@ -2,7 +2,7 @@ import React from "react";
 
 export default function HeaderSection({ jobTitle, tagline }) {
 	return (
-		<div className="absolute right-[63px] top-[16px] flex flex-col items-end">
+		<div className="absolute right-[63px] top-[24px] flex flex-col items-end">
 			<span className="mb-[18px] h-[6px] w-[60px] bg-accent" aria-hidden="true" />
 			<h1 className="font-serif text-[56px] font-medium leading-[1.1] tracking-[-0.015em] text-ink">
 				Alberto Ricci

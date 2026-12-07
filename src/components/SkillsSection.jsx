@@ -29,7 +29,7 @@ const ROLES = [
 
 export default function SkillsSection() {
 	return (
-		<div className="absolute right-[63px] top-[192px] flex gap-[44px] items-start">
+		<div className="absolute right-[63px] top-[209px] flex gap-[44px] items-start">
 			{ROLES.map(({ Icon, label, note }) => (
 				<div key={label} className="relative flex flex-col items-center gap-[6px] text-accent">
 					{React.createElement(Icon, ICON_PROPS)}

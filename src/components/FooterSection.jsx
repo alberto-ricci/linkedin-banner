@@ -5,7 +5,7 @@ export default function FooterSection() {
 	const languages = ["IT", "GB", "RO"];
 
 	return (
-		<div className="absolute right-[63px] bottom-[24px] flex items-center gap-[14px] text-[19px] italic text-ink-3">
+		<div className="absolute right-[63px] bottom-[22px] flex items-center gap-[14px] text-[19px] italic text-ink-3">
 			<span>Always happy to connect, I speak</span>
 			<div className="flex gap-[8px]">
 				{languages.map((code) => (
